@@ -32,6 +32,9 @@ https://github.com/h-enk/hyas
     "stylelint": "14.7.1",
     "stylelint-config-standard-scss": "3.0.0"
 
+## 依存関係
+https://github.com/KamePowerWorld/www.kamesuta.com/network/dependencies
+
 ## Lighthouse
 比較してみた
 
