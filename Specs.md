@@ -42,4 +42,4 @@ https://github.com/KamePowerWorld/www.kamesuta.com/network/dependencies
 ![image](https://user-images.githubusercontent.com/75793267/164002488-e4b72223-c60c-4bfd-bcb2-a4f8099177ce.png)
 
 ### このサイト
-![image](https://user-images.githubusercontent.com/75793267/164265214-5323036c-1900-47ba-87a7-50b6e891fe9a.png)
+![image](https://user-images.githubusercontent.com/75793267/164420361-da158fdd-4b41-41f4-9d7b-4837300f144c.png)
